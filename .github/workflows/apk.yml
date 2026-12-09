@@ -1,0 +1,26 @@
+name: Build APK
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create project
+        run: |
+          base64 -d > p.tgz <<'B64'
+          H4sIAAAAAAAAA+w9XXMbR3J+5q8YI1UnwEbWAD9Tku0LCEISIpBgAEiyY7tQS2AIbrjYhXcXlHgyq/QRx6mSE+eSq0rV1V3uzg/J
+          VeWFli2bkWW56n4B8Bf8S9I9H4vZ3VkAlEVectE+iOROT09Pd09Pd0/PyhwM3njljJ8CPGsrK+wnPPGf7PfiylJhdXFxeW159ZVC
+          sbC0vPIKWTlrwvAZ+oHpEfKK57rBNLhZ7f9HHxPkvzO07K7R88yuTc9iDBTw6vJyqvxXi4sx+S+uLi69QgpnQUz8+X8u/4E97FmO
+          T+4sEHisLrnQcfuG6XQ91+oaoB221TEDy3UuLBwtLIj3Atox+9QfmB1KLgxNw99z/WDfNEybesEFBgCoBpZNm919srS8wF516a45
+          tIOy6+xaPYEHH2WkajcNHz59y0F8i8vhG5BfjwZiEPnygHo+4Cq7XUqK8bdbQDi5UDQKHO3RgkptfYBE+Aptvjv0OrQMzUDfjmVb
+          wSH5K/PAvMGxGTcqjWa1vtUursVomrvLETD3jyN/XP++1znTPeD09r9YXFp+af/P45Hy75uWc1ZKcHr5LxZWCy/lfx5PRP5/Cxbq
+          DJTg9PJfKhSKL+V/Hk9S/sMXrgLPIf/lwupL+Z/Ho5W/cL1elB6cXv4r8PtL+Z/HM1X+zPX+8VpwCvmvFJYXQf6rxZW1l/I/j2cO
+          +W9CU6kTWAcQxBgIctoxWIyfGv8X15ZXloT8l5aLEPgXFovLSysv4//zeCB83zd7lMQD7ksLC1Z/4HoBkbmATdOxdqkPLbEGUCFD
+          6keiseM6AXUCA0Nh14HfMPZOhaqyH6nNg76xzekFYuBfLwHZ88zBntXxYTzbTTY7NDCue1bivesb65gE0zc4XTtJMrRsu7eol0ZJ
+          n3Yt02hYTi+AeadBDTz3wOpSz2jSIABYPwHhU+/A6lDDcQNrV2RIjC3lj5rlA3Oo1+SACQS3rG4Ppr0+DICQtNbyHu3sr7u309or
+          XSto0dtJ0Yj2muVQ06uZh+4wFaZ5ywo6e2mtiP2GRW+ltrsm6t7CYLhjWx3SsU3fJ6ppIoCAOl2fhC/u8LzOwLMOzIASOQKBFR8M
+          /Tyx3d6lCASnkPi3Ko65Y9NutFXyiHR2WtSmoGr9KIBkEqHBNXp4y/W6MAgNNoYeExT+Xt4zAz/aS2Ud8Sl1GAyTBYP7y/oB9TxQ
+          EtHLDWgnoF1ygIk41yl7FLBkuZYS3zyg3aoDM3Q6tAnzpDk1kTUcgKqFfTTAlyawmL5iyw55
